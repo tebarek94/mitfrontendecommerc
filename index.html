@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Footwear & Access | Premium E-commerce</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <p>Free shipping on orders over $50 | 30-day return policy</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="main-header">
+          <div class="logo">
+            <h1>F<span>&</span>A</h1>
+          </div>
+
+          <!-- Hamburger Menu Button - Only visible on mobile -->
+          <button class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+          </button>
+
+          <nav>
+            <ul class="nav-links">
+              <li><a href="#" id="homeLink" class="active">Home</a></li>
+              <li><a href="#" id="footwearLink">Footwear</a></li>
+              <li><a href="#" id="accessoriesLink">Accessories</a></li>
+              <li><a href="#" id="newArrivalsLink">New Arrivals</a></li>
+              <li><a href="#" id="brandsLink">Brands</a></li>
+              <li><a href="#" id="saleLink">Sale</a></li>
+            </ul>
+          </nav>
+          <div class="header-actions">
+            <div class="search-container">
+              <input
+                type="text"
+                class="search-input"
+                id="searchInput"
+                placeholder="Search products..."
+              />
+              <button class="search-btn" id="searchBtn">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+            <div class="header-icons">
+              <div class="user-icon"><i class="fas fa-user"></i></div>
+              <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="close-mobile-nav" id="closeMobileNav">&times;</button>
+      <ul class="mobile-nav-links">
+        <li>
+          <a href="#" id="mobileHomeLink" class="mobile-nav-link">Home</a>
+        </li>
+        <li>
+          <a href="#" id="mobileFootwearLink" class="mobile-nav-link"
+            >Footwear</a
+          >
+        </li>
+        <li>
+          <a href="#" id="mobileAccessoriesLink" class="mobile-nav-link"
+            >Accessories</a
+          >
+        </li>
+        <li>
+          <a href="#" id="mobileNewArrivalsLink" class="mobile-nav-link"
+            >New Arrivals</a
+          >
+        </li>
+        <li>
+          <a href="#" id="mobileBrandsLink" class="mobile-nav-link">Brands</a>
+        </li>
+        <li>
+          <a href="#" id="mobileSaleLink" class="mobile-nav-link">Sale</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Rest of your HTML remains the same -->
+    <!-- Home Page -->
+    <div id="homePage">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container">
+          <h2>Step into Style & Comfort</h2>
+          <p>
+            Discover the latest trends in footwear and accessories. From running
+            shoes to fashion accessories, we have everything you need to
+            complete your look.
+          </p>
+          <button class="shop-now-btn" id="shopNowBtn">Shop Now</button>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-container" id="productsContainer">
+          <!-- Products will be dynamically generated here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Search Results Page -->
+    <div class="search-results-container" id="searchResultsPage">
+      <div class="container">
+        <div class="search-results-header">
+          <h2 class="section-title">Search Results</h2>
+          <div class="search-results-count" id="searchResultsCount">
+            0 products found
+          </div>
+        </div>
+        <div class="products-container" id="searchResultsContainer">
+          <!-- Search results will be dynamically generated here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Page -->
+    <div class="product-details-page" id="productDetailsPage">
+      <div class="container">
+        <button class="back-to-home" id="backToHome">
+          <i class="fas fa-arrow-left"></i> Back to Products
+        </button>
+
+        <div class="product-detail-container">
+          <div class="product-detail-images">
+            <img
+              id="detailMainImage"
+              src=""
+              alt="Product Image"
+              class="main-product-image"
+            />
+            <div class="thumbnail-images" id="thumbnailContainer">
+              <!-- Thumbnails will be dynamically generated here -->
+            </div>
+          </div>
+
+          <div class="product-detail-info">
+            <h1 id="detailTitle"></h1>
+            <div class="product-detail-price" id="detailPrice"></div>
+            <div class="product-detail-rating" id="detailRating"></div>
+            <p class="product-detail-description" id="detailDescription"></p>
+
+            <div class="color-options">
+              <h3>Color</h3>
+              <div class="color-selector" id="colorSelector">
+                <!-- Color options will be dynamically generated here -->
+              </div>
+            </div>
+
+            <div class="size-options" id="sizeOptionsContainer">
+              <!-- Size options will be dynamically generated here -->
+            </div>
+
+            <div class="quantity-selector">
+              <h3>Quantity</h3>
+              <button class="quantity-btn" id="decreaseQty">-</button>
+              <input
+                type="number"
+                class="quantity-input"
+                id="quantityInput"
+                value="1"
+                min="1"
+                max="10"
+              />
+              <button class="quantity-btn" id="increaseQty">+</button>
+            </div>
+
+            <div class="product-detail-actions">
+              <button class="add-to-cart-detail" id="addToCartDetail">
+                Add to Cart
+              </button>
+              <button class="buy-now-btn" id="buyNowBtn">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-header">
+        <h3>Your Shopping Cart</h3>
+        <button class="close-cart" id="closeCart">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be dynamically generated here -->
+      </div>
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Footwear & Access</h3>
+            <p>
+              Your one-stop shop for premium footwear and accessories. We bring
+              you the latest trends with quality and comfort.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="#" class="footer-nav" data-page="home">Home</a>
+            <a href="#" class="footer-nav" data-page="footwear">Footwear</a>
+            <a href="#" class="footer-nav" data-page="accessories"
+              >Accessories</a
+            >
+            <a href="#" class="footer-nav" data-page="new-arrivals"
+              >New Arrivals</a
+            >
+          </div>
+          <div class="footer-section">
+            <h3>Customer Service</h3>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Return Policy</a>
+            <a href="#">FAQs</a>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>123 Fashion Street, Style City</p>
+            <p>contact@footwearaccess.com</p>
+            <p>+(251) 123-4567</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2026 Footwear & Access. All rights reserved. devloped</p>
+        </div>
+      </div>
+    </footer>
+    <script src="javascript.js"></script>
+  </body>
+</html>
